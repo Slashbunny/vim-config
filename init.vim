@@ -285,15 +285,6 @@ autocmd FileType markdown vmap <Leader><Bslash> :EasyAlign*<Bar><Enter>
 " Ledger
 autocmd FileType ledger noremap <silent><buffer> <Space> :call ledger#transaction_state_toggle(line('.'), ' *?!')<CR>
 
-
-" *****************************************************************************
-" Windows-specific
-" *****************************************************************************
-if has("win32")
-    source $VIMRUNTIME/scripts/mswin.vim
-endif
-
-
 " *****************************************************************************
 " Visual Colors/Themes
 " *****************************************************************************
